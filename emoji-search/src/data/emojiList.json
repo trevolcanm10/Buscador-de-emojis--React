@@ -1,0 +1,12 @@
+[
+  { "title": "Grinning", "symbol": "😀", "keywords": "face happy smile" },
+  { "title": "Joy", "symbol": "😂", "keywords": "face cry laugh funny" },
+  { "title": "Heart Eyes", "symbol": "😍", "keywords": "love heart eyes" },
+  { "title": "Thumbs Up", "symbol": "👍", "keywords": "hand like ok" },
+  { "title": "Fire", "symbol": "🔥", "keywords": "hot lit fire" },
+  { "title": "Clap", "symbol": "👏", "keywords": "hands clap bravo" },
+  { "title": "Thinking", "symbol": "🤔", "keywords": "face thinking question" },
+  { "title": "Rocket", "symbol": "🚀", "keywords": "space launch startup" },
+  { "title": "Party", "symbol": "🥳", "keywords": "celebration birthday fun" },
+  { "title": "Star", "symbol": "⭐", "keywords": "night favorite sparkle" }
+]
